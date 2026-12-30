@@ -23,7 +23,7 @@
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,python,html,css,js,tailwind,postgres,bootstrap,go,docker,linux,git,github,spring" />
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,html,css,js,tailwind,postgres,bootstrap,go,docker,linux,git,github,spring,ubuntu,arduino" />
 </p>
 
 ---
